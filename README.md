@@ -54,7 +54,7 @@ Vehicle Rental and Fleet Maintenance Management System.
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/jahiruddin-khan-723363459)
+- LinkedIn: [My LinkedIn Profile]www.linkedin.com/in/jahiruddin-khan-723363459
 - GitHub: [My GitHub](YOUR_GITHUB_URL)
 
 ---
